@@ -40,20 +40,20 @@ Sunday                   147 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Java                     8 hrs 59 mins       ███████████████░░░░░░░░░░   59.37 % 
-Scala                    1 hr 49 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
-Other                    1 hr 42 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.29 % 
-Markdown                 1 hr 39 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
-JSON                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
+Java                     5 hrs 41 mins       █████████████░░░░░░░░░░░░   53.64 % 
+Scala                    1 hr 41 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.99 % 
+Other                    1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
+Markdown                 1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.76 % 
+JSON                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
 
 🔥 Editors: 
-Claude Code              10 hrs 15 mins      █████████████████░░░░░░░░   67.68 % 
-IntelliJ IDEA            4 hrs 39 mins       ████████░░░░░░░░░░░░░░░░░   30.72 % 
-VS Code                  14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
+Claude Code              6 hrs 59 mins       ████████████████░░░░░░░░░   65.88 % 
+IntelliJ IDEA            3 hrs 22 mins       ████████░░░░░░░░░░░░░░░░░   31.83 % 
+VS Code                  14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
 
 💻 Operating System: 
-Linux                    14 hrs 3 mins       ███████████████████████░░   92.81 % 
-Windows                  1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
+Linux                    9 hrs 31 mins       ██████████████████████░░░   89.84 % 
+Windows                  1 hr 4 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.16 % 
 ```
 
 **Timeline**
@@ -61,7 +61,7 @@ Windows                  1 hr 5 mins         ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/addmulchueh/addmulchueh/main/assets/bar_graph.png)
 
 
- Last Updated on 16/12/2026 10:40:59 UTC
+ Last Updated on 17/12/2026 03:59:55 UTC
 <!--END_SECTION:waka-->
 
 
