@@ -11,26 +11,26 @@
 </picture>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-408%20hrs%207%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-411%20hrs%2027%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                46 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
-🌆 Daytime                772 commits         █████████░░░░░░░░░░░░░░░░   35.25 % 
-🌃 Evening                886 commits         ██████████░░░░░░░░░░░░░░░   40.46 % 
-🌙 Night                  486 commits         ██████░░░░░░░░░░░░░░░░░░░   22.19 % 
+🌞 Morning                46 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
+🌆 Daytime                775 commits         █████████░░░░░░░░░░░░░░░░   35.08 % 
+🌃 Evening                886 commits         ██████████░░░░░░░░░░░░░░░   40.11 % 
+🌙 Night                  502 commits         ██████░░░░░░░░░░░░░░░░░░░   22.73 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   337 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.39 % 
-Tuesday                  365 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
-Wednesday                272 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
-Thursday                 205 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
-Friday                   534 commits         ██████░░░░░░░░░░░░░░░░░░░   24.38 % 
-Saturday                 330 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
-Sunday                   147 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+Monday                   337 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.26 % 
+Tuesday                  381 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
+Wednesday                272 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.31 % 
+Thursday                 205 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.28 % 
+Friday                   534 commits         ██████░░░░░░░░░░░░░░░░░░░   24.17 % 
+Saturday                 333 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
+Sunday                   147 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
 ```
 
 
@@ -40,20 +40,20 @@ Sunday                   147 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Java                     12 hrs 53 mins      ████████████████░░░░░░░░░   65.59 % 
-Other                    3 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
-Markdown                 2 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
-Text                     20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
-C++                      14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
+Java                     11 hrs 12 mins      ██████████████░░░░░░░░░░░   55.73 % 
+Markdown                 4 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   21.93 % 
+Other                    2 hrs 32 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.60 % 
+Text                     48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.05 % 
+Python                   31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
 
 🔥 Editors: 
-Claude Code              16 hrs 3 mins       ████████████████████░░░░░   81.75 % 
-IntelliJ IDEA            3 hrs 19 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
-VS Code                  15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
+Claude Code              17 hrs 16 mins      █████████████████████░░░░   85.85 % 
+IntelliJ IDEA            2 hrs 30 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
+VS Code                  20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
 
 💻 Operating System: 
-Linux                    16 hrs 43 mins      █████████████████████░░░░   85.15 % 
-Windows                  2 hrs 55 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
+Linux                    17 hrs 56 mins      ██████████████████████░░░   89.20 % 
+Windows                  2 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
 ```
 
 **Timeline**
@@ -61,7 +61,7 @@ Windows                  2 hrs 55 mins       ████░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/addmulchueh/addmulchueh/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 03:13:23 UTC
+ Last Updated on 20/12/2026 02:57:16 UTC
 <!--END_SECTION:waka-->
 
 
