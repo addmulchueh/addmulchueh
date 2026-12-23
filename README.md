@@ -17,20 +17,20 @@
 
 ```text
 🌞 Morning                46 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
-🌆 Daytime                775 commits         █████████░░░░░░░░░░░░░░░░   35.05 % 
-🌃 Evening                887 commits         ██████████░░░░░░░░░░░░░░░   40.12 % 
-🌙 Night                  503 commits         ██████░░░░░░░░░░░░░░░░░░░   22.75 % 
+🌆 Daytime                778 commits         █████████░░░░░░░░░░░░░░░░   35.12 % 
+🌃 Evening                887 commits         ██████████░░░░░░░░░░░░░░░   40.05 % 
+🌙 Night                  504 commits         ██████░░░░░░░░░░░░░░░░░░░   22.75 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   338 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.29 % 
-Tuesday                  382 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.28 % 
-Wednesday                272 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.30 % 
-Thursday                 205 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.27 % 
-Friday                   534 commits         ██████░░░░░░░░░░░░░░░░░░░   24.15 % 
-Saturday                 333 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.06 % 
-Sunday                   147 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
+Monday                   338 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.26 % 
+Tuesday                  386 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.43 % 
+Wednesday                272 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.28 % 
+Thursday                 205 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
+Friday                   534 commits         ██████░░░░░░░░░░░░░░░░░░░   24.11 % 
+Saturday                 333 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.03 % 
+Sunday                   147 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
 ```
 
 
@@ -40,20 +40,20 @@ Sunday                   147 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Java                     10 hrs 53 mins      █████████████░░░░░░░░░░░░   51.61 % 
-Markdown                 5 hrs 17 mins       ██████░░░░░░░░░░░░░░░░░░░   25.07 % 
-Other                    3 hrs 7 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
-Text                     48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 % 
-Python                   36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
+Java                     9 hrs 26 mins       ████████████░░░░░░░░░░░░░   47.25 % 
+Markdown                 5 hrs 17 mins       ███████░░░░░░░░░░░░░░░░░░   26.46 % 
+Other                    3 hrs 7 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
+Text                     48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 % 
+Python                   36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.05 % 
 
 🔥 Editors: 
-Claude Code              18 hrs 37 mins      ██████████████████████░░░   88.31 % 
-IntelliJ IDEA            2 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
-VS Code                  6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+Claude Code              17 hrs 31 mins      ██████████████████████░░░   87.70 % 
+IntelliJ IDEA            2 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   10.13 % 
+VS Code                  26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
 
 💻 Operating System: 
-Linux                    18 hrs 45 mins      ██████████████████████░░░   88.95 % 
-Windows                  2 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
+Linux                    17 hrs 18 mins      ██████████████████████░░░   86.68 % 
+Windows                  2 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.32 % 
 ```
 
 **Timeline**
@@ -61,7 +61,7 @@ Windows                  2 hrs 19 mins       ███░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/addmulchueh/addmulchueh/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 04:58:04 UTC
+ Last Updated on 23/12/2026 04:08:28 UTC
 <!--END_SECTION:waka-->
 
 
