@@ -11,7 +11,7 @@
 </picture>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-431%20hrs%206%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-432%20hrs%2058%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -40,20 +40,20 @@ Sunday                   150 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Java                     7 hrs 38 mins       ███████████░░░░░░░░░░░░░░   42.66 % 
-Markdown                 5 hrs 22 mins       ████████░░░░░░░░░░░░░░░░░   30.02 % 
-Other                    1 hr 53 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.59 % 
-Python                   1 hr 42 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.54 % 
-TOML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
+Java                     7 hrs 38 mins       ███████████████░░░░░░░░░░   59.40 % 
+Markdown                 1 hr 45 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
+Python                   1 hr 42 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
+Other                    1 hr 10 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
+C++                      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
 
 🔥 Editors: 
-Claude Code              15 hrs 25 mins      ██████████████████████░░░   86.05 % 
-IntelliJ IDEA            1 hr 58 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
-VS Code                  31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
+Claude Code              10 hrs 58 mins      █████████████████████░░░░   85.33 % 
+IntelliJ IDEA            1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.63 % 
+VS Code                  31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
 
 💻 Operating System: 
-Linux                    13 hrs 27 mins      ███████████████████░░░░░░   75.11 % 
-Windows                  4 hrs 27 mins       ██████░░░░░░░░░░░░░░░░░░░   24.89 % 
+Linux                    8 hrs 40 mins       █████████████████░░░░░░░░   67.38 % 
+Windows                  4 hrs 11 mins       ████████░░░░░░░░░░░░░░░░░   32.62 % 
 ```
 
 **Timeline**
@@ -61,7 +61,7 @@ Windows                  4 hrs 27 mins       ██████░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/addmulchueh/addmulchueh/main/assets/bar_graph.png)
 
 
- Last Updated on 01/01/2027 04:45:36 UTC
+ Last Updated on 02/01/2027 04:11:05 UTC
 <!--END_SECTION:waka-->
 
 
